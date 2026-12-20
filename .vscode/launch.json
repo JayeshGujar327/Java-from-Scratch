@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "practq1",
+            "request": "launch",
+            "mainClass": "practq1",
+            "projectName": "java-preparation-series-_2a7617c3"
+        },
+        {
+            "type": "java",
+            "name": "demo",
+            "request": "launch",
+            "mainClass": "demo",
+            "projectName": "java-preparation-series-_2a7617c3"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open Java_40_Workbook.html",
+            "file": "c:\\Users\\gujar\\OneDrive\\Desktop\\java preparation series\\java-preparation-series-\\Day-01\\Java_40_Workbook.html"
+        }
+    ]
+}
