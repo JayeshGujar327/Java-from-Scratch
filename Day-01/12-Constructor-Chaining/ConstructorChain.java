@@ -15,6 +15,6 @@ public class ConstructorChain {
 
     public static void main(String[] args)
     {
-        ConstructorChain obj = new ConstructorChain();
+        new ConstructorChain();
     }
 }

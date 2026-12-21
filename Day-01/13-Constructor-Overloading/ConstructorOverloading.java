@@ -23,10 +23,10 @@ ConstructorOverloading(String name,int age)
 
 
     public static void main(String[] args){
-        ConstructorOverloading c1 = new  ConstructorOverloading();
-         ConstructorOverloading c2 = new  ConstructorOverloading("jayesh");
-          ConstructorOverloading c3 = new  ConstructorOverloading("jayesh",24);
-           ConstructorOverloading c4 = new  ConstructorOverloading("jayesh",24, 28000);
+         new  ConstructorOverloading();
+         new  ConstructorOverloading("jayesh");
+         new  ConstructorOverloading("jayesh",24);
+            new  ConstructorOverloading("jayesh",24, 28000);
 
 
 
