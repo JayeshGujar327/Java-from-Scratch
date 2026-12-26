@@ -9,7 +9,7 @@ public class FinalTypes {
 
     // Parameterized constructor
     FinalTypes(int employeeId)
-    {
+    { 
         this.employeeId = employeeId;
     }
 
