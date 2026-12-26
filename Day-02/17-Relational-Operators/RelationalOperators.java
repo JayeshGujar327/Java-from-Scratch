@@ -5,7 +5,7 @@ import java.util.Scanner;
 // Relational operators are used to compare two values.
 // They return a boolean result, either true or false.
 
-// ==  Equal to
+// ==  Equal to 
 // !=  Not equal to
 // >   Greater than
 // <   Less than
