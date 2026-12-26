@@ -3,7 +3,7 @@
 // Explicit type casting is also known as narrowing type casting.
 // It is used to manually convert a value from one data type
 // to another when Java requires an explicit conversion.
-
+ 
 // Syntax
 // targetDataType variable = (targetDataType) value;
 
